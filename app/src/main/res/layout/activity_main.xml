@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- SECCIÓN: AÑADIR TAREA -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AFEGIR NOVA TASCA"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/editTitol"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Títol de la tasca"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/editDescripcio"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="Descripció"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estat:"
+            android:layout_marginBottom="4dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerEstat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tags (selecciona múltiples):"
+            android:layout_marginBottom="4dp"/>
+
+        <LinearLayout
+            android:id="@+id/tagsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+            <!-- Tags se añadirán dinámicamente -->
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnAfegirTasca"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AFEGIR TASCA"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="@color/purple_500"/>
+
+        <!-- SECCIÓN: AÑADIR NUEVO TAG -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AFEGIR NOU TAG"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/editNouTag"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nom del nou tag"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnAfegirTag"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AFEGIR TAG"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="@color/teal_700"/>
+
+        <!-- SECCIÓN: VER TAREAS -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VEURE TASQUES"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnVeureTotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VEURE TOTES LES TASQUES"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnFiltrarTag"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FILTRAR PER TAG"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerTagsFiltre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- LISTA DE TAREAS -->
+        <TextView
+            android:id="@+id/tvLlistaTasques"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Llista de tasques:"
+            android:layout_marginBottom="8dp"/>
+
+        <ListView
+            android:id="@+id/listViewTasques"
+            android:layout_width="match_parent"
+            android:layout_height="400dp"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
